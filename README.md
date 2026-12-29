@@ -1,3 +1,5 @@
+**Deprecated: Now using manylinux2014 from https://github.com/pypa/manylinux**
+
 sqlite-build-env-i386
 ===========
 
